@@ -32,13 +32,23 @@ git lfs pull
 
 echo.
 echo ===================================================
-echo   2. AVVIO SERVER HORRORLAND 2
+echo   2. AVVIO TUNNEL PLAYIT.GG E SERVER HORRORLAND 2
 echo   IMPORTANTE: Per chiudere, scrivi "stop" qui sotto!
 echo   NON chiudere la finestra con la X in alto a destra.
 echo ===================================================
 echo.
 
+:: Avvia Playit.gg in una finestra ridotta a icona
+if exist "playit.exe" (
+    start /min "Playit Tunnel" playit.exe
+) else (
+    echo [AVVISO] playit.exe non trovato nella cartella. Avvio solo in locale.
+)
+
 call start.bat
+
+:: Chiude Playit.gg automaticamente quando il server viene stoppato
+taskkill /IM playit.exe /F >nul 2>nul
 
 echo.
 echo ===================================================
