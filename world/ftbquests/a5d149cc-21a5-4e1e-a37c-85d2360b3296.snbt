@@ -1,0 +1,25 @@
+{
+	version: 1
+	uuid: "a5d149cc21a54e1ea37c85d2360b3296"
+	name: "custanz#a5d149cc"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		05E5F8949B3E1718: 1L
+	}
+	started: {
+		080035B5EA4139BB: 1797171297703L
+		05E5F8949B3E1718: 1797171297703L
+		1114AFAF1A87DFC7: 1797171297703L
+		0000000000000001: 1797171297703L
+	}
+	completed: {
+		080035B5EA4139BB: 1797171297710L
+		05E5F8949B3E1718: 1797171297710L
+		1114AFAF1A87DFC7: 1797171297710L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

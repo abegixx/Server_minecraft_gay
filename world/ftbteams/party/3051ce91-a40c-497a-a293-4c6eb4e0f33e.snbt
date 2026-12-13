@@ -1,0 +1,24 @@
+{
+	id: "3051ce91-a40c-497a-a293-4c6eb4e0f33e"
+	type: "party"
+	owner: "f092af13-6be2-4056-9825-d502c305c2ca"
+	ranks: {
+		a5d149cc-21a5-4e1e-a37c-85d2360b3296: "member"
+		f092af13-6be2-4056-9825-d502c305c2ca: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "abegix's Party"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF8C59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1797173454217L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"abegix\"],\"color\":\"yellow\"}" }
+		{ from: "f092af13-6be2-4056-9825-d502c305c2ca", date: 1797173454233L, text: "{\"translate\":\"ftbteams.message.invited\",\"with\":[{\"text\":\"custanz\",\"color\":\"yellow\"}],\"color\":\"green\"}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1797173458395L, text: "{\"translate\":\"ftbteams.message.joined\",\"with\":[\"custanz\"],\"color\":\"green\"}" }
+	]
+	extra: { }
+}

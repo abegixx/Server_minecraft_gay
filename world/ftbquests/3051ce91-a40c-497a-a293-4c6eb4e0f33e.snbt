@@ -1,0 +1,25 @@
+{
+	version: 1
+	uuid: "3051ce91a40c497aa2934c6eb4e0f33e"
+	name: "abegix_s_Party#3051ce91"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		05E5F8949B3E1718: 1L
+	}
+	started: {
+		080035B5EA4139BB: 1797172386882L
+		05E5F8949B3E1718: 1797172386882L
+		1114AFAF1A87DFC7: 1797172386882L
+		0000000000000001: 1797172386882L
+	}
+	completed: {
+		080035B5EA4139BB: 1797172386883L
+		05E5F8949B3E1718: 1797172386883L
+		1114AFAF1A87DFC7: 1797172386883L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}
