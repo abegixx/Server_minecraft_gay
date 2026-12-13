@@ -8,15 +8,7 @@
 		id: "evilcraft:vengeance_essence"
 	}
 	id: "6D0ECE7E01501FB3"
-	images: [{
-		height: 5.0d
-		id: "67A857A14FFB2576"
-		image: "kubejs:textures/horrorland2/evilcraftlogo.png"
-		rotation: 0.0d
-		width: 10.0d
-		x: -1.0d
-		y: 1.5d
-	}]
+	images: [ ]
 	order_index: 10
 	quest_links: [ ]
 	quests: [

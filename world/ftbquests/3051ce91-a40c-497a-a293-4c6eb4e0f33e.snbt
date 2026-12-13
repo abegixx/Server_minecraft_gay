@@ -20,6 +20,12 @@
 	}
 	repeatable: { }
 	completion_count: { }
-	claimed_rewards: { }
-	player_data: { }
+	claimed_rewards: {
+		"f092af136be240569825d502c305c2ca:73513F3567D50AD8": 1797187372194L
+	}
+	player_data: {
+		f092af136be240569825d502c305c2ca: {
+			can_edit: 1b
+		}
+	}
 }

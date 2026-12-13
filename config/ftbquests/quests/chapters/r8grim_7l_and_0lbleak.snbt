@@ -8,35 +8,7 @@
 		id: "grim_and_bleak:suffering_flesh"
 	}
 	id: "3B1D0E46719C5BD9"
-	images: [
-		{
-			height: 5.0d
-			id: "1DF5764775BBC6B4"
-			image: "kubejs:textures/horrorland2/grimandbleaklogo.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: 0.0d
-			y: -2.0d
-		}
-		{
-			height: 5.0d
-			id: "66A8B2E0511433BE"
-			image: "kubejs:textures/horrorland2/grimandbleak1.png"
-			rotation: 0.0d
-			width: 7.0d
-			x: 7.0d
-			y: 5.5d
-		}
-		{
-			height: 5.0d
-			id: "65002B920CF80FEA"
-			image: "kubejs:textures/horrorland2/grimandbleak2.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: -6.5d
-			y: 6.5d
-		}
-	]
+	images: [ ]
 	order_index: 3
 	quest_links: [ ]
 	quests: [

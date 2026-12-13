@@ -5,15 +5,7 @@
 	filename: "r4welcome_to_clhorrorland_2"
 	group: ""
 	id: "080035B5EA4139BB"
-	images: [{
-		height: 5.0d
-		id: "0736EC25636994DB"
-		image: "kubejs:textures/horrorland2/title.png"
-		rotation: 0.0d
-		width: 10.0d
-		x: 0.0d
-		y: -2.0d
-	}]
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [{

@@ -11,44 +11,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "0EA18B8D0107CF96"
-	images: [
-		{
-			height: 5.0d
-			id: "1FC6FECA72665C2A"
-			image: "kubejs:textures/horrorland2/bosseslogo.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: -0.5d
-			y: -0.5d
-		}
-		{
-			height: 6.0d
-			id: "6B488F7D5620E8C4"
-			image: "kubejs:textures/horrorland2/7.png"
-			rotation: 0.0d
-			width: 6.0d
-			x: -3.5d
-			y: 4.5d
-		}
-		{
-			height: 5.0d
-			id: "2CC0D5A6AFC155A6"
-			image: "kubejs:textures/horrorland2/8.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: 4.5d
-			y: 4.5d
-		}
-		{
-			height: 5.0d
-			id: "40107695802897A5"
-			image: "kubejs:textures/horrorland2/10.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: -0.5d
-			y: 8.5d
-		}
-	]
+	images: [ ]
 	order_index: 9
 	quest_links: [ ]
 	quests: [

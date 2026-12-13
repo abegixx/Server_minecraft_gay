@@ -11,15 +11,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "50D8274C19F6E1EB"
-	images: [{
-		height: 5.0d
-		id: "24D5CFDC5621F453"
-		image: "kubejs:textures/horrorland2/deeperanddarkerlogo.png"
-		rotation: 0.0d
-		width: 10.0d
-		x: 0.0d
-		y: -1.0d
-	}]
+	images: [ ]
 	order_index: 6
 	quest_links: [ ]
 	quests: [

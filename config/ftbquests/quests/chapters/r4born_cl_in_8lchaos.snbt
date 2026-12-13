@@ -8,35 +8,7 @@
 		id: "born_in_chaos_v1:spiritual_easter_egg"
 	}
 	id: "72F0ACECF7719B4D"
-	images: [
-		{
-			height: 5.0d
-			id: "680912B51BB9C4B8"
-			image: "kubejs:textures/horrorland2/borninchaoslogo.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: 0.0d
-			y: -1.5d
-		}
-		{
-			height: 5.0d
-			id: "166532D5B3C52D38"
-			image: "kubejs:textures/horrorland2/12.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: -5.0d
-			y: 3.5d
-		}
-		{
-			height: 5.0d
-			id: "6FA44CCD85687C5A"
-			image: "kubejs:textures/horrorland2/14.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: 4.0d
-			y: 3.5d
-		}
-	]
+	images: [ ]
 	order_index: 4
 	quest_links: [ ]
 	quests: [

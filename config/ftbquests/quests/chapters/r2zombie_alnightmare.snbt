@@ -8,35 +8,7 @@
 		id: "zoniex:deathly_onyx"
 	}
 	id: "14A3D9A1DC6717F5"
-	images: [
-		{
-			height: 5.0d
-			id: "3733BF165B1EE2FA"
-			image: "kubejs:textures/horrorland2/zombiesexpansionlogo.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			height: 5.0d
-			id: "54BAB64DC27AE4A6"
-			image: "kubejs:textures/horrorland2/1.png"
-			rotation: 0.0d
-			width: 5.0d
-			x: -3.0d
-			y: 4.5d
-		}
-		{
-			height: 5.0d
-			id: "298E1BE3A0E12C39"
-			image: "kubejs:textures/horrorland2/2.png"
-			rotation: 0.0d
-			width: 2.5d
-			x: 4.0d
-			y: 4.5d
-		}
-	]
+	images: [ ]
 	order_index: 8
 	quest_links: [ ]
 	quests: [

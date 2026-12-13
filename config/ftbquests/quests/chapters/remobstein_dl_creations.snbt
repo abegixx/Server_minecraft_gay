@@ -8,44 +8,7 @@
 		id: "mobstein:witherstein_spawn_eggg"
 	}
 	id: "0477CFD30EC86DEA"
-	images: [
-		{
-			height: 5.0d
-			id: "2435280A0B6FD70A"
-			image: "kubejs:textures/horrorland2/mobsteinlogo.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: 0.0d
-			y: -0.5d
-		}
-		{
-			height: 5.0d
-			id: "08592FAA330DC27B"
-			image: "kubejs:textures/horrorland2/4.png"
-			rotation: 0.0d
-			width: 3.0d
-			x: -4.5d
-			y: 3.0d
-		}
-		{
-			height: 3.0d
-			id: "16035C788854EDB6"
-			image: "kubejs:textures/horrorland2/5.png"
-			rotation: 0.0d
-			width: 2.0d
-			x: 0.0d
-			y: 5.0d
-		}
-		{
-			height: 5.0d
-			id: "28D8DC5483835243"
-			image: "kubejs:textures/horrorland2/6.png"
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.5d
-			y: 3.0d
-		}
-	]
+	images: [ ]
 	order_index: 5
 	quest_links: [ ]
 	quests: [

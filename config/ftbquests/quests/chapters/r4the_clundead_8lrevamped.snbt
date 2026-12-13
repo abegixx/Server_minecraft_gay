@@ -8,44 +8,7 @@
 		id: "undead_revamp2:chainsword"
 	}
 	id: "422E7D4B90197BB5"
-	images: [
-		{
-			height: 5.0d
-			id: "0B3FBE9E205F70CD"
-			image: "kubejs:textures/horrorland2/theundeadrevamped.png"
-			rotation: 0.0d
-			width: 10.0d
-			x: -0.5d
-			y: 0.5d
-		}
-		{
-			height: 2.5d
-			id: "18957A1D45989E75"
-			image: "kubejs:textures/horrorland2/aura.png"
-			rotation: 0.0d
-			width: 2.5d
-			x: -4.0d
-			y: 5.0d
-		}
-		{
-			height: 2.5d
-			id: "1642C01523C0EE3A"
-			image: "kubejs:textures/horrorland2/farmer.png"
-			rotation: 0.0d
-			width: 2.5d
-			x: 3.0d
-			y: 5.0d
-		}
-		{
-			height: 2.5d
-			id: "6F89E5DF4C1E349F"
-			image: "kubejs:textures/horrorland2/hunter.png"
-			rotation: 0.0d
-			width: 2.5d
-			x: 0.0d
-			y: 7.5d
-		}
-	]
+	images: [ ]
 	order_index: 7
 	quest_links: [ ]
 	quests: [

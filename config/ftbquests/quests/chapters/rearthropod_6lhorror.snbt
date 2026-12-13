@@ -8,15 +8,7 @@
 		id: "arphex:hedonic_gem"
 	}
 	id: "1A07A3D99382CBCA"
-	images: [{
-		height: 5.0d
-		id: "20FD2C05375FA782"
-		image: "kubejs:textures/horrorland2/arthropodlogo.png"
-		rotation: 0.0d
-		width: 10.0d
-		x: 0.0d
-		y: -1.0d
-	}]
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
