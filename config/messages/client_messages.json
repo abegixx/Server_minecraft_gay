@@ -1,0 +1,15 @@
+[
+  {
+    "identifier": "default_message",
+    "schedule": "on_first_join",
+    "type": "chat",
+    "repeats": false,
+    "pack_intro": true,
+    "link": "https://bisecthosting.com/flashh",
+    "text": "§bThanks for playing!
+§aRecommended shaders are enabled by default.
+§7Experiencing lag? Press §eK §7to disable them.
+§bEnjoy multiplayer and get §e25% OFF§b!
+§a➜ Click here §7to get your discount and support us!§f"
+  }
+]
