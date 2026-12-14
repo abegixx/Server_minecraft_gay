@@ -4,11 +4,24 @@
 	name: "abegix#1b20bf6a"
 	lock: false
 	rewards_blocked: false
-	task_progress: { }
-	started: { }
-	completed: { }
+	task_progress: {
+		05E5F8949B3E1718: 1L
+	}
+	started: {
+		080035B5EA4139BB: 1797265664094L
+		05E5F8949B3E1718: 1797265664094L
+		1114AFAF1A87DFC7: 1797265664094L
+		0000000000000001: 1797265664094L
+	}
+	completed: {
+		080035B5EA4139BB: 1797265664100L
+		05E5F8949B3E1718: 1797265664100L
+		1114AFAF1A87DFC7: 1797265664100L
+	}
 	repeatable: { }
 	completion_count: { }
-	claimed_rewards: { }
+	claimed_rewards: {
+		"1b20bf6a89d432808eff90f13a234da4:73513F3567D50AD8": 1797265694552L
+	}
 	player_data: { }
 }

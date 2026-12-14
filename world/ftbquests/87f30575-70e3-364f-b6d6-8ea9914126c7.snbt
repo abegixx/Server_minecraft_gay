@@ -4,9 +4,20 @@
 	name: "custanz#87f30575"
 	lock: false
 	rewards_blocked: false
-	task_progress: { }
-	started: { }
-	completed: { }
+	task_progress: {
+		05E5F8949B3E1718: 1L
+	}
+	started: {
+		080035B5EA4139BB: 1797265708263L
+		05E5F8949B3E1718: 1797265708263L
+		1114AFAF1A87DFC7: 1797265708263L
+		0000000000000001: 1797265708263L
+	}
+	completed: {
+		080035B5EA4139BB: 1797265708264L
+		05E5F8949B3E1718: 1797265708264L
+		1114AFAF1A87DFC7: 1797265708264L
+	}
 	repeatable: { }
 	completion_count: { }
 	claimed_rewards: { }
