@@ -10383,18 +10383,6 @@
     },
     "done": true
   },
-  "mcwtrpdoors:recipes/warped/warped_paper_trapdoor": {
-    "criteria": {
-      "has_logs": "2026-12-14 16:49:55 +0100"
-    },
-    "done": true
-  },
-  "mcwtrpdoors:recipes/warped/warped_swamp_trapdoor": {
-    "criteria": {
-      "has_logs": "2026-12-14 16:49:55 +0100"
-    },
-    "done": true
-  },
   "regions_unexplored:recipes/redstone/brimwood_fence_gate": {
     "criteria": {
       "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
@@ -10404,6 +10392,60 @@
   "regions_unexplored:recipes/redstone/brimwood_pressure_plate": {
     "criteria": {
       "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/building_blocks/brimwood_stairs": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/redstone/brimwood_door": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/decorations/brimwood_fence": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/building_blocks/brimwood_slab": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/decorations/brimwood_sign": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/redstone/brimwood_button": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/redstone/brimwood_trapdoor": {
+    "criteria": {
+      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
+    },
+    "done": true
+  },
+  "mcwtrpdoors:recipes/warped/warped_paper_trapdoor": {
+    "criteria": {
+      "has_logs": "2026-12-14 16:49:55 +0100"
+    },
+    "done": true
+  },
+  "mcwtrpdoors:recipes/warped/warped_swamp_trapdoor": {
+    "criteria": {
+      "has_logs": "2026-12-14 16:49:55 +0100"
     },
     "done": true
   },
@@ -10437,18 +10479,6 @@
     },
     "done": true
   },
-  "regions_unexplored:recipes/building_blocks/brimwood_stairs": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
-    },
-    "done": true
-  },
-  "minecraft:nether/get_wither_skull": {
-    "criteria": {
-      "wither_skull": "2026-12-14 16:52:48 +0100"
-    },
-    "done": true
-  },
   "mcwtrpdoors:recipes/warped/warped_ranch_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-14 16:49:55 +0100"
@@ -10458,24 +10488,6 @@
   "mcwfurnitures:recipes/warped": {
     "criteria": {
       "has_wood": "2026-12-14 16:49:55 +0100"
-    },
-    "done": true
-  },
-  "supplementaries:recipe/blackstone_lamp": {
-    "criteria": {
-      "has_item_minecraft_shroomlight_2": "2026-12-14 16:50:03 +0100"
-    },
-    "done": true
-  },
-  "regions_unexplored:recipes/redstone/brimwood_door": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/skull_banner_pattern": {
-    "criteria": {
-      "has_wither_skeleton_skull": "2026-12-14 16:52:48 +0100"
     },
     "done": true
   },
@@ -10509,33 +10521,9 @@
     },
     "done": true
   },
-  "mcwlights:recipes/shroomlight_slab": {
-    "criteria": {
-      "has_wood": "2026-12-14 16:50:03 +0100"
-    },
-    "done": true
-  },
   "mcwtrpdoors:recipes/warped/warped_classic_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-14 16:49:55 +0100"
-    },
-    "done": true
-  },
-  "regions_unexplored:recipes/decorations/brimwood_fence": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
-    },
-    "done": true
-  },
-  "regions_unexplored:recipes/building_blocks/brimwood_slab": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
-    },
-    "done": true
-  },
-  "regions_unexplored:recipes/decorations/brimwood_sign": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
     },
     "done": true
   },
@@ -10551,12 +10539,6 @@
     },
     "done": true
   },
-  "regions_unexplored:recipes/redstone/brimwood_button": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
-    },
-    "done": true
-  },
   "mcwtrpdoors:recipes/warped/warped_cottage_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-14 16:49:55 +0100"
@@ -10566,12 +10548,6 @@
   "mcwtrpdoors:recipes/acacia/warped_bark_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-14 16:49:55 +0100"
-    },
-    "done": true
-  },
-  "regions_unexplored:recipes/redstone/brimwood_trapdoor": {
-    "criteria": {
-      "has_brimwood_planks": "2026-12-14 16:49:27 +0100"
     },
     "done": true
   },
@@ -10593,9 +10569,33 @@
     },
     "done": true
   },
+  "supplementaries:recipe/blackstone_lamp": {
+    "criteria": {
+      "has_item_minecraft_shroomlight_2": "2026-12-14 16:50:03 +0100"
+    },
+    "done": true
+  },
+  "mcwlights:recipes/shroomlight_slab": {
+    "criteria": {
+      "has_wood": "2026-12-14 16:50:03 +0100"
+    },
+    "done": true
+  },
   "supplementaries:recipe/deepslate_lamp_copper_torch": {
     "criteria": {
       "has_item_minecraft_shroomlight_2": "2026-12-14 16:50:03 +0100"
+    },
+    "done": true
+  },
+  "minecraft:nether/get_wither_skull": {
+    "criteria": {
+      "wither_skull": "2026-12-14 16:52:48 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/skull_banner_pattern": {
+    "criteria": {
+      "has_wither_skeleton_skull": "2026-12-14 16:52:48 +0100"
     },
     "done": true
   },
