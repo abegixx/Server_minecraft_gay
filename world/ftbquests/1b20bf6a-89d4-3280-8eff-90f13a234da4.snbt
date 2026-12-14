@@ -1,0 +1,14 @@
+{
+	version: 1
+	uuid: "1b20bf6a89d432808eff90f13a234da4"
+	name: "abegix#1b20bf6a"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

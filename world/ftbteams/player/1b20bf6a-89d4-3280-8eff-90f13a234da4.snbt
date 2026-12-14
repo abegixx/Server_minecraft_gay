@@ -1,0 +1,19 @@
+{
+	id: "1b20bf6a-89d4-3280-8eff-90f13a234da4"
+	type: "player"
+	player_name: "abegix"
+	ranks: {
+		1b20bf6a-89d4-3280-8eff-90f13a234da4: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "abegix"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFFB59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [ ]
+	extra: { }
+}
