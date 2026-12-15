@@ -30,7 +30,7 @@
 	#This setting enables insanity mode specifically when the Tormentor is active, or Torment mode when the tier 3 Tormentor or above is active.
 	tormentpresencemodes = false
 	#List IDs of any mobs you'd like to disable from the mod, separated by commas. You can find a mob's ID with the /summon command, but note that the arphex: part is not needed, and that this disables mobs completely from being spawned in any way, including existing mobs on world reload. Works on virtually all types of entities from the mod
-	disable_specific_mobs = ["mob_id", "mob_id", "mob_id (add as many as needed, e.g. spider_snatcher)"]
+	disable_specific_mobs = ["spider_ambusher", "spider_snatcher", "centipede_evoker", "giant_centipede"]
 	#Enabled by default - controls whether non-boss hallucinations (like the spider ones) can spawn. Boss hallucinations are controlled by boss spawning.
 	enablenon-bosshallucinationspawning = true
 	#If you're not getting enough spawns from the other spawn settings, you can boost them even further with this mode at the cost of reducing vanilla mob spawns on solid ground (potential performance impact). Replaces X in 10 vanilla mobs with a random arphex mob. If insanity mode is enabled, it will replace them with random insanity mode mobs (can include crawling dimension mobs). Therefore, if you set this value to 10.0, it will replace 10/10 (100%) of vanilla mobs with random arphex equivalents. 1.0 by default
