@@ -116,16 +116,21 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:old_growth_birch_forest": "2026-12-14 18:12:34 +0100",
       "minecraft:snowy_slopes": "2026-12-13 17:15:18 +0100",
       "minecraft:forest": "2026-12-13 13:53:48 +0100",
-      "minecraft:deep_dark": "2026-12-13 16:03:14 +0100",
       "minecraft:river": "2026-12-13 13:58:13 +0100",
+      "minecraft:stony_shore": "2026-12-15 21:50:03 +0100",
+      "minecraft:dripstone_caves": "2026-12-14 18:16:11 +0100",
+      "minecraft:frozen_peaks": "2026-12-13 17:24:43 +0100",
+      "minecraft:old_growth_birch_forest": "2026-12-14 18:12:34 +0100",
+      "minecraft:frozen_ocean": "2026-12-15 23:14:02 +0100",
+      "minecraft:frozen_river": "2026-12-15 23:13:55 +0100",
+      "minecraft:deep_dark": "2026-12-13 16:03:14 +0100",
+      "minecraft:ocean": "2026-12-15 21:51:14 +0100",
       "minecraft:grove": "2026-12-13 17:13:41 +0100",
       "minecraft:meadow": "2026-12-13 17:41:37 +0100",
       "minecraft:birch_forest": "2026-12-14 18:15:57 +0100",
-      "minecraft:dripstone_caves": "2026-12-14 18:16:11 +0100",
-      "minecraft:frozen_peaks": "2026-12-13 17:24:43 +0100",
+      "minecraft:snowy_beach": "2026-12-15 23:14:25 +0100",
       "minecraft:plains": "2026-12-13 15:15:12 +0100",
       "minecraft:jagged_peaks": "2026-12-13 22:01:19 +0100"
     },
@@ -2067,9 +2072,11 @@
       "salmon": "2026-12-13 16:09:08 +0100",
       "cooked_beef": "2026-12-13 16:51:34 +0100",
       "beef": "2026-12-13 15:27:23 +0100",
+      "baked_potato": "2026-12-15 22:41:38 +0100",
       "porkchop": "2026-12-13 15:28:12 +0100",
       "apple": "2026-12-13 13:58:31 +0100",
       "cooked_chicken": "2026-12-13 15:43:16 +0100",
+      "cooked_cod": "2026-12-15 23:13:51 +0100",
       "cooked_salmon": "2026-12-13 16:22:31 +0100",
       "carrot": "2026-12-13 21:50:22 +0100"
     },
@@ -3142,6 +3149,7 @@
   "regions_unexplored:regions_explored": {
     "criteria": {
       "mycotoxic_undergrowth": "2026-12-14 17:44:01 +0100",
+      "mountains": "2026-12-15 23:12:10 +0100",
       "silver_birch_forest": "2026-12-14 18:14:36 +0100",
       "temperate_grove": "2026-12-13 15:16:37 +0100",
       "maple_forest": "2026-12-13 17:10:33 +0100",
@@ -3157,6 +3165,7 @@
   },
   "regions_unexplored:pioneer": {
     "criteria": {
+      "mountains": "2026-12-15 23:12:10 +0100",
       "silver_birch_forest": "2026-12-14 18:14:36 +0100",
       "temperate_grove": "2026-12-13 15:16:37 +0100",
       "maple_forest": "2026-12-13 17:10:33 +0100",
@@ -4686,6 +4695,7 @@
       "minecraft:blaze": "2026-12-13 23:15:39 +0100",
       "minecraft:skeleton": "2026-12-14 18:16:17 +0100",
       "minecraft:zombified_piglin": "2026-12-13 23:14:55 +0100",
+      "minecraft:silverfish": "2026-12-15 22:18:26 +0100",
       "minecraft:spider": "2026-12-13 15:33:59 +0100",
       "minecraft:wither_skeleton": "2026-12-13 23:16:02 +0100",
       "minecraft:zombie": "2026-12-13 22:01:17 +0100",
@@ -11049,9 +11059,21 @@
     },
     "done": true
   },
+  "iceandfire:recipes/combat/armor_silver_metal_boots": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 18:32:14 +0100"
+    },
+    "done": true
+  },
   "iceandfire:recipes/combat/armor_silver_metal_leggings": {
     "criteria": {
       "has_the_recipe": "2026-12-14 18:32:17 +0100"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_silver_metal_chestplate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-14 18:32:20 +0100"
     },
     "done": true
   },
@@ -11067,15 +11089,213 @@
     },
     "done": true
   },
-  "iceandfire:recipes/combat/armor_silver_metal_boots": {
+  "yungscavebiomes:recipes/building_blocks/brittle_sandstone": {
     "criteria": {
-      "has_the_recipe": "2026-12-14 18:32:14 +0100"
+      "has_sand": "2026-12-15 22:00:47 +0100"
     },
     "done": true
   },
-  "iceandfire:recipes/combat/armor_silver_metal_chestplate": {
+  "supplementaries:recipe/sus_sand": {
     "criteria": {
-      "has_the_recipe": "2026-12-14 18:32:20 +0100"
+      "has_item_minecraft_sand_1": "2026-12-15 22:00:47 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-15 22:00:47 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glass": {
+    "criteria": {
+      "has_smelts_to_glass": "2026-12-15 22:00:47 +0100"
+    },
+    "done": true
+  },
+  "mcwroofs:recipes/concrete": {
+    "criteria": {
+      "has_planks": "2026-12-15 22:00:47 +0100"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/kitchen_hood": {
+    "criteria": {
+      "has_kitchen_hood": "2026-12-15 22:53:13 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-15 22:44:33 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_blasting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-15 22:18:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-15 22:44:33 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/under_lock_and_key": {
+    "criteria": {
+      "under_lock_and_key": "2026-12-15 22:37:29 +0100"
+    },
+    "done": true
+  },
+  "evenmoreinstruments:recipes/looper": {
+    "criteria": {
+      "has_item": "2026-12-15 22:44:23 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-15 22:44:33 +0100"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/kitchen_hood_pipe": {
+    "criteria": {
+      "has_kitchen_hood_pipe": "2026-12-15 22:53:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod_from_campfire_cooking": {
+    "criteria": {
+      "has_cod": "2026-12-15 22:44:47 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod": {
+    "criteria": {
+      "has_cod": "2026-12-15 22:44:47 +0100"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/cod_jerky": {
+    "criteria": {
+      "has_meat": "2026-12-15 22:44:47 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_juice": {
+    "criteria": {
+      "has_melon_slice": "2026-12-15 22:44:33 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/steak_and_potatoes": {
+    "criteria": {
+      "has_baked_potato": "2026-12-15 22:39:52 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_cod_from_smoking": {
+    "criteria": {
+      "has_cod": "2026-12-15 22:44:47 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_blasting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-15 22:18:46 +0100"
+    },
+    "done": true
+  },
+  "powah:recipes/misc/crafting/dielectric_rod": {
+    "criteria": {
+      "has_iron_bars": "2026-12-15 22:53:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_smelting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-15 22:18:46 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_copper_block": {
+    "criteria": {
+      "has_raw_copper": "2026-12-15 22:18:51 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_gold_block": {
+    "criteria": {
+      "has_raw_gold": "2026-12-15 22:18:46 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/item_lore": {
+    "criteria": {
+      "has_item_minecraft_name_tag_1": "2026-12-15 22:44:05 +0100"
+    },
+    "done": true
+  },
+  "supplementaries:adventure/road_sign": {
+    "criteria": {
+      "structure_found": "2026-12-15 23:15:11 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-15 22:44:33 +0100"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/decorations/iron_ladder": {
+    "criteria": {
+      "has_iron_bars": "2026-12-15 22:53:13 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/minecraft_trials_edition": {
+    "criteria": {
+      "minecraft_trials_edition": "2026-12-15 22:35:46 +0100"
+    },
+    "done": true
+  },
+  "powah:recipes/misc/crafting/dielectric_rod_h": {
+    "criteria": {
+      "has_iron_bars": "2026-12-15 22:53:13 +0100"
+    },
+    "done": true
+  },
+  "undead_revamp2:sugarcoat": {
+    "criteria": {
+      "sugarcoat_0": "2026-12-15 23:12:48 +0100"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_cyclops": {
+    "criteria": {
+      "killed_fire_dragon": "2026-12-15 23:17:13 +0100"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/stuffed_potato": {
+    "criteria": {
+      "has_baked_potato": "2026-12-15 22:39:52 +0100"
+    },
+    "done": true
+  },
+  "securitycraft:recipes/tools/universal_owner_changer": {
+    "criteria": {
+      "has_name_tag": "2026-12-15 22:44:05 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/copper_ingot_from_smelting_raw_copper": {
+    "criteria": {
+      "has_raw_copper": "2026-12-15 22:18:51 +0100"
     },
     "done": true
   },
