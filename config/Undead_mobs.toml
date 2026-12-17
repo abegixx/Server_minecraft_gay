@@ -44,7 +44,7 @@
 
 ["The Lechery"]
 	#This has to do with world ore generation
-	"Do Lechery spawn as ore blocks" = true
+	"Do Lechery spawn as ore blocks" = false
 
 ["The Dungeon"]
 	#Can The Dungeon mob and its structures spawn in thiss world?
