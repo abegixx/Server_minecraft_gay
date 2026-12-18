@@ -1,0 +1,164 @@
+#Allow rare Wires natural spawns at night.
+naturalSpawns = true
+#Allow the director to place one stalker behind isolated survival players at night. Respects doMobSpawning.
+stalkerEncounters = true
+#Minimum seconds between encounter attempts per player; first attempt is delayed too.
+# Default: 180
+# Range: 60 ~ 3600
+encounterIntervalSeconds = 180
+#Two damage points equal one heart.
+# Default: 8.0
+# Range: 0.0 ~ 1000.0
+attackDamage = 8.0
+#One in N eligible natural spawn attempts succeeds.
+# Default: 24
+# Range: 1 ~ 10000
+spawnRoll = 24
+#Place persistent cobblestone below Wires on water contact. Respects mobGriefing and entity griefing events.
+waterBridge = true
+#Send a short Wires jumpscare only when Wires directly causes the actual player death. Environmental deaths do not qualify.
+deathJumpscare = true
+#Unobserved stalking seconds before a possible hunt, plus 0-10 seconds random delay. Close approach or hitting Wires provokes immediately.
+# Default: 35
+# Range: 10 ~ 300
+stalkDurationSeconds = 35
+#Rare nighttime signals, whispers, apparitions, footsteps and blackouts for survival players.
+artifactEvents = true
+#Minimum seconds between random signal-event attempts; the first one is delayed too.
+# Default: 180
+# Range: 30 ~ 3600
+artifactEventIntervalSeconds = 180
+#Allow rare signal-loss disconnects and the /tbp event kick command. No inventory/progress deletion.
+kickEvents = false
+#Allow timed access-denied disconnects and /tbp event lock. Disable to bypass existing locks.
+temporaryLockouts = false
+#Real-time seconds before a locked player can reconnect; also expires while the world is closed.
+# Default: 60
+# Range: 5 ~ 600
+lockoutDurationSeconds = 60
+#Allow positional knocking at nearby closed wooden doors. Does not change blocks.
+doorKnocks = true
+#Occasionally interrupt sleep at night with a nightmare. No damage or monster spawn.
+nightmares = true
+#Chance per sleep attempt after 35 ticks, outside a nightmare cooldown.
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+nightmareChance = 0.25
+#Minimum world-time seconds between nightmares per player.
+# Default: 600
+# Range: 60 ~ 7200
+nightmareCooldownSeconds = 600
+#Wires may open reachable, unpowered wooden doors while hunting. Respects mobGriefing and entity griefing hooks. Doors are not broken.
+wiresOpensDoors = true
+#Allow bounded Watcher/Crawler/Mimic encounters and rare major Broken One events. Wires remains independent.
+expandedEncounters = true
+
+[worldIsLying]
+	#Unified 0.8 director. Disabling restores legacy scheduling.
+	enabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	globalIntensity = 1.0
+	#Minimum seconds; randomized up to three times this interval. No events at login.
+	# Default: 180
+	# Range: 30 ~ 7200
+	eventIntervalSeconds = 180
+	#Keep one in N new hallway/basement placement candidates; affects newly generated chunks only.
+	# Default: 1
+	# Range: 1 ~ 16
+	structureRarity = 1
+	debugLogging = false
+	impossible_hallway = true
+	dont_look_away = true
+	someone_is_home = true
+	reality_desync = true
+	fake_player = true
+	breathing_walls = true
+	false_sunrise = true
+	the_basement = true
+	corrupted_memories = true
+	something_behind_you = true
+	second_silence = true
+
+[lunarCorruption]
+	#Persistent original 16-stage moon anomaly. Disabling pauses progress and restores the ordinary moon.
+	enabled = true
+	#Allow restrained lunar weighting and contextual memories in the shared horror director.
+	events = true
+	#Experienced Overworld nights before activation can begin; empty-server/time jumps do not advance stages.
+	# Default: 8
+	# Range: 1 ~ 10000
+	minimumNights = 8
+	#Experienced nights per stage. Sleep counts a night once; /time skips count at most one and never rewind progress.
+	# Default: 3
+	# Range: 1 ~ 1000
+	nightsPerStage = 3
+	#Activation chance per eligible experienced night after the grace period.
+	# Default: 0.06
+	# Range: 0.0 ~ 1.0
+	activationChance = 0.06
+
+[worldKnowsYou]
+	enabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	horrorIntensity = 1.0
+	thirdFootstep = true
+	floorMinusOne = true
+	# Default: 1
+	# Range: 1 ~ 16
+	floorStructureRarity = 1
+	houseRemembers = true
+	# Default: 2
+	# Range: 1 ~ 4
+	trackedHomeRegions = 2
+	# Default: 64
+	# Range: 16 ~ 128
+	recordedHomeChanges = 64
+	# Default: 7
+	# Range: 1 ~ 30
+	homeRetentionMinecraftDays = 7
+	# Default: 32768
+	# Range: 4096 ~ 65536
+	homeHistoryByteBudget = 32768
+	# Default: 1200
+	# Range: 60 ~ 7200
+	homeMemoryCooldownSeconds = 1200
+	distantPlayer = true
+	# Default: 1200
+	# Range: 60 ~ 7200
+	distantPlayerCooldownSeconds = 1200
+	sleepAnomalies = true
+	# Default: 0.18
+	# Range: 0.0 ~ 1.0
+	sleepAnomalyChance = 0.18
+	# Default: 1800
+	# Range: 60 ~ 7200
+	sleepAnomalyCooldownSeconds = 1800
+	moonObservation = true
+	windowSilhouettes = true
+	# Default: 900
+	# Range: 60 ~ 7200
+	thirdFootstepCooldownSeconds = 900
+	# Default: 900
+	# Range: 60 ~ 7200
+	windowCooldownSeconds = 900
+
+[falseMemories]
+	enabled = true
+	acoustics = true
+	#Optional OpenAL EFX low-pass/reverb. Disable with other acoustic mods; unsupported devices retain spatial fallback.
+	advancedAudio = false
+	processVanillaPositionalAudio = true
+	phantomAudio = true
+	visualFalseMemories = true
+	misplaced = true
+	villagerAnomalies = true
+	inGameWarnings = true
+	doorLocks = true
+	thinAir = true
+	hollowBelow = true
+	oneAbove = true
+	# Default: 600
+	# Range: 120 ~ 7200
+	minimumEncounterSeconds = 600

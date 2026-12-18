@@ -10,7 +10,7 @@
   "debugNativeImage": false,
   "disableSearchTree": false,
   "debugChunkLoading": false,
-  "debugThreadsStuck": false,
+  "debugThreadsStuck": true,
   "disableEternalStarlightProgress": false,
   "skipTickingUnloadedFluxNetworks": false
 }
