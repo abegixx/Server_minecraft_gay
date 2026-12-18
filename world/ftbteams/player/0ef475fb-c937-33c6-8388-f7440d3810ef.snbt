@@ -1,0 +1,19 @@
+{
+	id: "0ef475fb-c937-33c6-8388-f7440d3810ef"
+	type: "player"
+	player_name: "ninjablu05"
+	ranks: {
+		0ef475fb-c937-33c6-8388-f7440d3810ef: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "ninjablu05"
+		"ftbteams:description": ""
+		"ftbteams:color": "#D8FF59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+		"ftbteams:team_stages": [ ]
+		"ftbteams:lives_remaining": 0
+	}
+	message_history: [ ]
+	extra: { }
+}

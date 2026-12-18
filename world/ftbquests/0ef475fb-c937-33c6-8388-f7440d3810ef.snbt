@@ -1,0 +1,25 @@
+{
+	version: 1
+	uuid: "0ef475fbc93733c68388f7440d3810ef"
+	name: "ninjablu05#0ef475fb"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		05E5F8949B3E1718: 1L
+	}
+	started: {
+		080035B5EA4139BB: 1797627232577L
+		05E5F8949B3E1718: 1797627232577L
+		1114AFAF1A87DFC7: 1797627232577L
+		0000000000000001: 1797627232577L
+	}
+	completed: {
+		080035B5EA4139BB: 1797627232584L
+		05E5F8949B3E1718: 1797627232584L
+		1114AFAF1A87DFC7: 1797627232584L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}
